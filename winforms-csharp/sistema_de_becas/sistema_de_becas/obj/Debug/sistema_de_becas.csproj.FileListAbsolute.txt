@@ -1,0 +1,10 @@
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\bin\Debug\sistema_de_becas.exe.config
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\bin\Debug\sistema_de_becas.exe
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\bin\Debug\sistema_de_becas.pdb
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\obj\Debug\sistema_de_becas.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\obj\Debug\sistema_de_becas.Form1.resources
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\obj\Debug\sistema_de_becas.Properties.Resources.resources
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\obj\Debug\sistema_de_becas.csproj.GenerateResource.cache
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\obj\Debug\sistema_de_becas.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\obj\Debug\sistema_de_becas.exe
+C:\Users\User\Desktop\3°DSA\PROF.JAVIER\Becas Municipal\winforms\sistema_de_becas\sistema_de_becas\obj\Debug\sistema_de_becas.pdb

@@ -1,0 +1,244 @@
+
+/* reset general para normalizar márgenes*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo para el cuerpo de la página */
+body {
+    font-family: 'Roboto', sans-serif; 
+    background-color: #f3f4f6;          
+    color: #1f2937;                    
+    line-height: 1.5;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;                 
+}
+
+/* Contenedor principal del formulario */
+.container {
+    background-color: #ffffff;         
+    width: 100%;
+    max-width: 800px;                 
+    border-radius: 12px;              
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); 
+    overflow: hidden;                 
+}
+
+/* encabezado visual (Header) con morado/azul */
+.header {
+    background: linear-gradient(135deg, #a41be4 0%, #773be6 100%);
+    color: #ffffff;
+    padding: 30px 40px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 14px;
+    opacity: 0.9;                     
+}
+
+.form-body {
+    padding: 40px;
+}
+
+/* titulos de seccion */
+.section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #5d58b9;                  
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e5e7eb; 
+    padding-bottom: 8px;
+    text-transform: uppercase;         
+    letter-spacing: 0.5px;
+}
+
+
+.section-title:first-of-type {
+    margin-top: 0;
+}
+
+/*distribución horizontal de inputs */
+.row {
+    display: flex;
+    gap: 20px;                        
+    margin-bottom: 20px;
+}
+
+.col {
+    flex: 1;                          
+    display: flex;
+    flex-direction: column;   
+}         
+
+
+label {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #374151;
+}
+
+/* asterisco rojo para indicar campos obligatorios (*) */
+label span {
+    color: #ef4444;
+    font-weight: bold;
+}
+
+/* estilo general para todos los campos de entrada de texto */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 14px;
+    border: 1px solid #d1d5db;               
+    border-radius: 6px;                
+    background-color: #f9fafb;
+    color: #111827;
+    transition: all 0.2s ease-in-out; 
+    outline: none;
+}
+
+/* color al ingresar un campo*/
+input:focus,
+select:focus {
+    border-color: #696ad1;             
+    background-color: #ffffff;        
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15); 
+}
+
+/* texto  abajo de los inputs */
+.help-text {
+    font-size: 11px;
+    color: #6b7280;
+    margin-top: 4px;
+}
+
+/* sexo*/
+.radio-group {
+    display: flex;
+    gap: 20px;
+    padding: 10px 0;                 
+}
+
+.radio-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.radio-option input {
+    cursor: pointer;
+    accent-color: #5650c2;            
+}
+
+/* contenedor botones de acción */
+.actions {
+    display: flex;
+    justify-content: flex-end;         /* alinea los botones a la derecha */
+    gap: 15px;
+    margin-top: 40px;
+}
+
+/* sstilo para los botones */
+.btn {
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+}
+
+/* boton Limpiar */
+.btn-clean {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+.btn-clean:hover {
+    background-color: #d1d5db;         
+}
+
+/* boton Enviar Inscripción  */
+.btn-submit {
+    background-color: #4f46e5;
+    color: #ffffff;
+}
+
+.btn-submit:hover {
+    background-color: #4338ca;
+    box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.3); 
+}
+
+/* alertas de error generales  */
+.alert {
+    padding: 14px 20px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.alert-error {
+    background-color: #fef2f2;
+    border: 1px solid #fee2e2;
+    color: #991b1b;
+}
+
+/*pagina responsiva para pantallas pequeñas */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .form-body {
+        padding: 20px;                  
+    }
+
+    /* transformamos las filas flexibles de horizontal a vertical */
+    .row {
+        flex-direction: column;
+        gap: 15px;                     
+        margin-bottom: 15px;
+    }
+
+    .header {
+        padding: 25px 20px;
+    }
+
+    .header h1 {
+        font-size: 22px;               
+    }
+
+    /* los botones en celular ocuparán todo el ancho de la pantalla y se apilarán */
+    .actions {
+        flex-direction: column-reverse; 
+        margin-top: 30px;
+    }
+
+    .btn {
+        width: 100%;                    
+        text-align: center;
+    }
+}

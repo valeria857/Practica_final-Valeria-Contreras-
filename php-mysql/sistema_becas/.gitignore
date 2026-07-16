@@ -1,0 +1,9 @@
+
+.vs/
+winforms-csharp/sistema_de_becas/.vs/
+
+
+**/bin/
+**/obj/
+*.user
+*.suo
